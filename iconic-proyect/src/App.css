@@ -1,0 +1,51 @@
+/* Fondo completo */
+.main-container {
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;     /* Centra verticalmente */
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #1f1c2c, #928dab); /* o cualquier fondo */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden; /* Evita scroll innecesario */
+}
+
+/* Tarjeta de información */
+.profile-card {
+  background-color: #ffffff;
+  color: #333;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 450px;
+  text-align: left;
+}
+
+/* Título */
+.profile-card h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #4b0082;
+  border-bottom: 2px solid #4b0082;
+  padding-bottom: 10px;
+}
+
+/* Lista */
+.profile-card ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.profile-card li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.profile-card strong {
+  color: #333;
+}
